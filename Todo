@@ -1,0 +1,35 @@
+# Fixes:
+ - Minimap object layer rendering
+ - Correct player attacking dash
+ - Grass destroying problem
+ - Make Map menu escaping clener
+ - Smoother alphaisation effect
+ - Animated tiles
+
+# Graphics
+ - Upscale and create sprites for players, PNJs and ennemies
+
+# Code:
+ - Ennemies cleaner animation (other directions)
+ - Improve Enemies's IA (idle moving)
+ - creating interactive PNJs and animals
+ - Shooting weapon (magic staff, bows)
+ - Player save
+ - Player inventory (With Stats, equipement, objects transport)
+ - Story (Triggrers in map, txt in Json and progress in player)
+ - House/Dungeon enter
+ - Shop (with menu)
+ - Teleport menu (with portals activation)
+ - Setting Menu
+ - Starting Menu
+ - Multiplayer socket
+
+# Map:
+ - Finish Collisions
+ - Finish Deepwood
+ - Finish Halhareg
+ - Finish Mountains
+ - Finish Candy
+ - Finish Laguna
+ - Finish Slug
+ - Finish Deathland

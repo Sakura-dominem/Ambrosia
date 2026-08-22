@@ -1,0 +1,12 @@
+{
+    "flame":{
+        "strength":10,
+        "cost":20,
+        "graphic":"graphics/skill-icon/Spell/Fireball.png"
+    },
+    "heal" :{
+        "strength":20,
+        "cost":10,
+        "graphic":"graphics/skill-icon/Spell/Heal.png"
+    }
+}

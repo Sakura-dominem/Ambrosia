@@ -1,0 +1,37 @@
+{
+    "Beorn":{
+        "Name":"Beorn",
+        "Gender":"Male",
+        "XP":[0,20,0],
+        "State":{
+            "Poisoned":false,
+            "Cursed":false
+        },
+        "Equipment":{
+            "Amulet":"Baldur's_Amulet",
+            "Ring1":false,
+            "Ring2":false,
+            "Helm":false,
+            "Armor":false,
+            "Gloves":false,
+            "Botts":false,
+            "Weapon1":"Bronze_Knife",
+            "Weapon2":"Oak_Shield"
+        },
+        "Inventory":{
+            "Space":[0,20],
+            "Contains":[]
+        },
+        "Stats":{
+            "PV":[20,20,0.5],
+            "PM":[10,10],
+            "Agility":10,
+            "Strength":20,
+            "Wisdom":10
+        },
+        "Spells":{
+            "Fire Dart":1
+        }
+    }
+}
+

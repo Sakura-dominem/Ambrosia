@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ambrosia"
+version = "1.0.0"
+description = "A Zelda-like game made with Pygame"
+requires-python = ">=3.12"
+
+dependencies = [
+    "pygame",
+    "pytmx",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+ambrosia = "ambrosia.main:main"
