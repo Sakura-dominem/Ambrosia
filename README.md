@@ -79,7 +79,7 @@ Copyright © 2026 Zélie
 
 ## Assets
 
-All graphical assets used by Ambrosia come from the **Ninja Adventure Asset Pack** by Pixel-Boy.
+All graphical and sound (musics and FXs) assets used by Ambrosia come from the **Ninja Adventure Asset Pack** by Pixel-Boy.
 
 The asset pack is released under the **CC0 1.0 Universal** license.
 
